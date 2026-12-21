@@ -2,7 +2,7 @@
   <section id="education" class="section education-section">
     <div class="section-shell" v-reveal>
       <div class="education-card">
-        <div class="education-icon" aria-hidden="true">BS CPE</div>
+        <!-- <div class="education-icon" aria-hidden="true">BS CPE</div> -->
         <div class="education-copy">
           <p class="eyebrow"><span class="eyebrow-dot"></span> Education</p>
           <h2>Bachelor of Science in<span> Computer Engineering</span></h2>
