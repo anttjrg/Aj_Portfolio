@@ -14,7 +14,8 @@
       <div class="skills-grid">
         <div v-for="(skill, index) in skills" :key="skill.name" class="skill-card" v-reveal>
           <span class="skill-number">0{{ index + 1 }}</span>
-          <span class="skill-symbol" :class="`skill-${skill.tone}`" aria-hidden="true">{{ skill.symbol }}</span>
+          <img v-if="skill.logo" :src="skill.logo" alt="" aria-hidden="true" class="skill-logo" />
+          <span v-else class="skill-symbol" :class="`skill-${skill.tone}`" aria-hidden="true">{{ skill.symbol }}</span>
           <span class="skill-name">{{ skill.name }}</span>
         </div>
       </div>
@@ -23,15 +24,22 @@
 </template>
 
 <script setup>
+import htmlLogo from '../assets/html.png';
+import cssLogo from '../assets/css-3.png';
+import javascriptLogo from '../assets/js.png';
+import vueLogo from '../assets/vue.svg';
+import reactLogo from '../assets/physics.png';
+import figmaLogo from '../assets/figma.png';
+
 const skills = [
-  { name: 'HTML5', symbol: '5', tone: 'orange' },
-  { name: 'CSS3', symbol: '3', tone: 'blue' },
-  { name: 'JavaScript', symbol: 'JS', tone: 'yellow' },
-  { name: 'Vue.js', symbol: 'V', tone: 'mint' },
-  { name: 'React', symbol: '✳', tone: 'cyan' },
-  { name: 'C#', symbol: '#', tone: 'purple' },
-  { name: 'Expo', symbol: 'E', tone: 'light' },
-  { name: 'Figma', symbol: 'F', tone: 'pink' },
+  { name: 'HTML5', logo: htmlLogo },
+  { name: 'CSS3', logo: cssLogo },
+  { name: 'JavaScript', logo: javascriptLogo },
+  { name: 'Vue.js', logo: vueLogo },
+  { name: 'React', logo: reactLogo },
+  { name: 'C#', symbol: 'C#', tone: 'purple' },
+  { name: 'Expo', symbol: 'Ex', tone: 'light' },
+  { name: 'Figma', logo: figmaLogo },
   { name: 'XML', symbol: '<>', tone: 'mint' }
 ];
 </script>

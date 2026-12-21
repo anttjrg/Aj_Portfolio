@@ -494,8 +494,15 @@ img {
   min-height: 85px;
   display: flex;
   align-items: center;
-  gap: 25px;
+  gap: 22px;
   border-top: 1px solid var(--line);
+}
+
+.tech-ribbon-label {
+  display: flex;
+  min-width: 130px;
+  flex-direction: column;
+  gap: 5px;
 }
 
 .tech-label,
@@ -506,21 +513,72 @@ img {
   letter-spacing: 0.14em;
 }
 
-.tech-list {
+.tech-ribbon-caption {
+  color: var(--paper);
+  font-size: 12px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+.tech-carousel {
+  min-width: 0;
   display: flex;
   flex: 1;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  gap: 12px 20px;
+  overflow: hidden;
+  mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent);
+}
+
+.tech-track,
+.tech-set {
+  display: flex;
+  width: max-content;
+  flex: 0 0 auto;
+  align-items: center;
+}
+
+.tech-track {
+  animation: marquee-right 34s linear infinite;
+}
+
+.tech-carousel:hover .tech-track,
+.tech-carousel:focus-within .tech-track {
+  animation-play-state: paused;
+}
+
+.tech-set {
+  gap: clamp(22px, 3vw, 42px);
+  padding-right: clamp(22px, 3vw, 42px);
+}
+
+.tech-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
   color: #d2e7d6;
   font-size: 12px;
   font-weight: 650;
+  white-space: nowrap;
+}
+
+.tech-item img {
+  width: 23px;
+  height: 23px;
+  object-fit: contain;
+}
+
+.tech-item img.tech-logo-github {
+  filter: brightness(0) invert(1);
 }
 
 .tech-more {
   color: var(--accent-light);
   font-size: 11px;
   white-space: nowrap;
+  transition: color 180ms ease;
+}
+
+.tech-more:hover {
+  color: var(--paper);
 }
 
 .section-heading {
@@ -558,22 +616,24 @@ img {
 
 .about-layout {
   display: grid;
-  grid-template-columns: minmax(0, 0.8fr) minmax(190px, 0.62fr) minmax(0, 1.15fr);
+  grid-template-columns: minmax(0, 1.1fr) minmax(290px, 0.78fr);
   align-items: center;
-  gap: 38px;
+  gap: clamp(48px, 8vw, 105px);
 }
 
 .about-layout .eyebrow {
-  margin-bottom: 16px;
+  margin-bottom: 17px;
 }
 
 .about-portrait {
   margin: 0;
+  justify-self: end;
+  width: min(100%, 390px);
 }
 
 .about-portrait-frame {
   position: relative;
-  aspect-ratio: 0.82;
+  aspect-ratio: 0.9;
   overflow: hidden;
   border: 1px solid rgba(145, 221, 181, 0.32);
   border-radius: 12px;
@@ -625,6 +685,10 @@ img {
   color: var(--muted);
   font-size: 14px;
   line-height: 1.85;
+}
+
+.about-copy .section-title {
+  margin-bottom: 24px;
 }
 
 .about-copy p {
@@ -870,6 +934,13 @@ img {
   color: #6d8d7e;
   font-family: Consolas, monospace;
   font-size: 8px;
+}
+
+.skill-logo {
+  width: 34px;
+  height: 34px;
+  display: block;
+  object-fit: contain;
 }
 
 .skill-symbol {
@@ -1253,6 +1324,11 @@ img {
   to { transform: rotate(336deg); }
 }
 
+@keyframes marquee-right {
+  from { transform: translateX(-50%); }
+  to { transform: translateX(0); }
+}
+
 @media (max-width: 900px) {
   .section {
     padding-block: 86px;
@@ -1414,23 +1490,28 @@ img {
   }
 
   .tech-ribbon {
-    align-items: flex-start;
-    flex-wrap: wrap;
-    gap: 15px;
-    padding-block: 20px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 15px 10px;
+    padding-block: 17px;
   }
 
-  .tech-label {
+  .tech-ribbon-label {
+    min-width: 0;
+  }
+
+  .tech-carousel {
+    grid-column: 1 / -1;
     width: 100%;
   }
 
-  .tech-list {
-    justify-content: flex-start;
-    gap: 13px 18px;
-    font-size: 11px;
+  .tech-track {
+    animation-duration: 27s;
   }
 
   .tech-more {
+    grid-column: 2;
+    grid-row: 1;
     align-self: center;
   }
 
@@ -1446,7 +1527,8 @@ img {
   }
 
   .about-portrait {
-    width: min(280px, 100%);
+    justify-self: start;
+    width: min(340px, 100%);
   }
 
   .about-facts {

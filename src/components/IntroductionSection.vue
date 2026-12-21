@@ -46,17 +46,49 @@
     </div>
 
     <div class="tech-ribbon section-shell" v-reveal>
-      <span class="tech-label">TOOLS I WORK WITH</span>
-      <div class="tech-list">
-        <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Vue.js</span>
-        <span>React</span><span>Figma</span><span>Expo</span><span>SQL</span>
+      <div class="tech-ribbon-label">
+        <span class="tech-label">MY TOOLKIT</span>
+        <span class="tech-ribbon-caption">Tools I work with</span>
       </div>
-      <a href="#skills" class="tech-more">And more <span aria-hidden="true">↓</span></a>
+      <div
+        class="tech-carousel"
+        role="group"
+        aria-label="Technology logos: HTML5, CSS3, JavaScript, Vue.js, React, Figma, MySQL, and GitHub"
+      >
+        <div class="tech-track" aria-hidden="true">
+          <div v-for="copy in 2" :key="copy" class="tech-set">
+            <div v-for="technology in technologies" :key="technology.name" class="tech-item">
+              <img :src="technology.logo" :class="`tech-logo-${technology.slug}`" alt="" />
+              <span>{{ technology.name }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#skills" class="tech-more">See all skills <span aria-hidden="true">↗</span></a>
     </div>
   </section>
 </template>
 
 <script setup>
+import htmlLogo from '../assets/html.png';
+import cssLogo from '../assets/css-3.png';
+import javascriptLogo from '../assets/js.png';
+import vueLogo from '../assets/vue.svg';
+import reactLogo from '../assets/physics.png';
+import figmaLogo from '../assets/figma.png';
+import mysqlLogo from '../assets/mysql.png';
+import githubLogo from '../assets/github.png';
 import profilePhoto from '../assets/AJ_profile2.png';
 import resumeUrl from '../assets/Babatio_Resume.pdf?url';
+
+const technologies = [
+  { name: 'HTML5', slug: 'html', logo: htmlLogo },
+  { name: 'CSS3', slug: 'css', logo: cssLogo },
+  { name: 'JavaScript', slug: 'javascript', logo: javascriptLogo },
+  { name: 'Vue.js', slug: 'vue', logo: vueLogo },
+  { name: 'React', slug: 'react', logo: reactLogo },
+  { name: 'Figma', slug: 'figma', logo: figmaLogo },
+  { name: 'MySQL', slug: 'mysql', logo: mysqlLogo },
+  { name: 'GitHub', slug: 'github', logo: githubLogo }
+];
 </script>

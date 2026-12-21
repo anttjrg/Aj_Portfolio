@@ -6,21 +6,11 @@
 
       <section id="about" class="section section-about">
         <div class="section-shell about-layout" v-reveal>
-          <div class="about-heading">
-            <p class="eyebrow"><span class="eyebrow-dot"></span> A little about me</p>
-            <h2 class="section-title">Thoughtful code.<br /><span>Useful experiences.</span></h2>
-          </div>
-          <figure class="about-portrait">
-            <div class="about-portrait-frame">
-              <img :src="professionalPhoto" alt="Anette Babatio in professional attire" />
-              <span class="portrait-pin" aria-hidden="true">AJ</span>
-            </div>
-            <figcaption>
-              <strong>Anette Babatio</strong>
-              <span>Software Engineer</span>
-            </figcaption>
-          </figure>
           <div class="about-copy">
+            <div class="about-heading">
+              <p class="eyebrow"><span class="eyebrow-dot"></span> A little about me</p>
+              <h2 class="section-title">Thoughtful code.<br /><span>Useful experiences.</span></h2>
+            </div>
             <p>
               I’m Anette, a software engineer who enjoys turning complex needs into clear,
               dependable digital products. I care about accessible interfaces, responsive
@@ -36,6 +26,16 @@
               <div><strong>6</strong><span>Featured projects</span></div>
             </div>
           </div>
+          <figure class="about-portrait">
+            <div class="about-portrait-frame">
+              <img :src="professionalPhoto" alt="Anette Babatio in professional attire" />
+              <span class="portrait-pin" aria-hidden="true">AJ</span>
+            </div>
+            <figcaption>
+              <strong>Anette Babatio</strong>
+              <span>Software Engineer</span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
