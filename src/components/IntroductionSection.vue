@@ -4,13 +4,13 @@
       <div class="hero-copy">
         <p class="eyebrow"><span class="eyebrow-dot"></span> Software engineer · Web &amp; mobile</p>
         <h1>
-          Building digital<br />
-          experiences that<br />
-          <span class="text-accent">feel effortless.</span>
+          Building better<br />
+          digital solutions.<br />
+          <span class="text-accent">Designing with intention.</span>
         </h1>
         <p class="hero-description">
-          Hi, I’m <strong>Anette Babatio</strong> — I build thoughtful, reliable applications
-          with a focus on clean interfaces, accessibility, and the people using them.
+          Hi, I’m <strong>Anette Babatio</strong> — a developer who values simplicity, creativity, and 
+          functionality. I enjoy building intuitive applications and meaningful digital solutions that make everyday interactions easier and more enjoyable. 
         </p>
 
         <div class="hero-actions">
