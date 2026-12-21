@@ -9,7 +9,7 @@
           <div class="about-copy">
             <div class="about-heading">
               <p class="eyebrow"><span class="eyebrow-dot"></span> A little about me</p>
-              <h2 class="section-title">Thoughtful code.<br /><span>Useful experiences.</span></h2>
+              <h2 class="section-title">Engineering clarity.<br /><span>Creating impact.</span></h2>
             </div>
             <p>
               I’m Anette, a software engineer who enjoys turning complex needs into clear,
@@ -17,12 +17,12 @@
               experiences, and the details that make software easier to use.
             </p>
             <p>
-              Today, I build and maintain Investor Relations tools at Euroland IR, working
-              across implementation, quality reviews, and collaboration with the team.
+              Currently, I develop and maintain Investor Relations tools at Euroland IR, focusing on implementation, 
+              interface refinement, quality assurance, and creating seamless experiences across devices.
             </p>
             <div class="about-facts">
               <div><strong>2025</strong><span>Computer Engineering graduate</span></div>
-              <div><strong>Web + mobile</strong><span>Products I love building</span></div>
+              <div><strong>Web + mobile</strong><span>What I love building</span></div>
               <div><strong>6</strong><span>Featured projects</span></div>
             </div>
           </div>

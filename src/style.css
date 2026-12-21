@@ -241,7 +241,7 @@ img {
 
 .hero-copy h1 {
   margin: 0;
-  font-size: clamp(46px, 6.1vw, 78px);
+  font-size: clamp(46px, 6.1vw, 55px);
   font-weight: 680;
   letter-spacing: -0.065em;
   line-height: 1.03;
@@ -283,7 +283,7 @@ img {
   padding: 0 19px;
   border: 1px solid transparent;
   border-radius: 5px;
-  font-size: 12px;
+  font-size: 14px;
   font-weight: 700;
   transition: transform 180ms ease, color 180ms ease, background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
 }
@@ -319,10 +319,10 @@ img {
 .hero-socials {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px 24px;
+  gap: 10px 30px;
   margin-top: 36px;
   color: #78998a;
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .hero-socials a {
@@ -572,7 +572,7 @@ img {
 
 .tech-more {
   color: var(--accent-light);
-  font-size: 11px;
+  font-size: 12px;
   white-space: nowrap;
   transition: color 180ms ease;
 }
@@ -767,7 +767,7 @@ img {
 
 .about-facts span {
   color: var(--muted);
-  font-size: 10px;
+  font-size: 11px;
   line-height: 1.4;
 }
 
@@ -1577,7 +1577,7 @@ img {
   }
 
   .about-portrait {
-    justify-self: start;
+    justify-self: center;
     width: min(340px, 100%);
   }
 
