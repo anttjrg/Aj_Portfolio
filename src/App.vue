@@ -1,41 +1,64 @@
 <template>
-  <div class="bg-gradient-to-r from-[#6a4c9c] via-[#570cac] to-[#ffe47a]">
-    <Suspense>
-      <template #default>
-        <div>
-          <!-- Check if user is logged in -->
-            <Navbar />
-            <IntroductionSection />
-            <EducationSection />
-            <SkillsSection />
-            <ExperienceSection />
-            <ProjectSection />
-            <Footer />
-            <BackTop />
-        </div>
-      </template>
+  <div class="site-shell">
+    <NavBar />
+    <main>
+      <IntroductionSection />
 
-      <template #fallback>
-        <div class="flex justify-center items-center min-h-screen bg-light-blue">
-          <LoadingSection />
+      <section id="about" class="section section-about">
+        <div class="section-shell about-layout" v-reveal>
+          <div class="about-heading">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> A little about me</p>
+            <h2 class="section-title">Thoughtful code.<br /><span>Useful experiences.</span></h2>
+          </div>
+          <figure class="about-portrait">
+            <div class="about-portrait-frame">
+              <img :src="professionalPhoto" alt="Anette Babatio in professional attire" />
+              <span class="portrait-pin" aria-hidden="true">AJ</span>
+            </div>
+            <figcaption>
+              <strong>Anette Babatio</strong>
+              <span>Software Engineer</span>
+            </figcaption>
+          </figure>
+          <div class="about-copy">
+            <p>
+              I’m Anette, a software engineer who enjoys turning complex needs into clear,
+              dependable digital products. I care about accessible interfaces, responsive
+              experiences, and the details that make software easier to use.
+            </p>
+            <p>
+              Today, I build and maintain Investor Relations tools at Euroland IR, working
+              across implementation, quality reviews, and collaboration with the team.
+            </p>
+            <div class="about-facts">
+              <div><strong>2025</strong><span>Computer Engineering graduate</span></div>
+              <div><strong>Web + mobile</strong><span>Products I love building</span></div>
+              <div><strong>6</strong><span>Featured projects</span></div>
+            </div>
+          </div>
         </div>
-      </template>
-    </Suspense>
+      </section>
+
+      <EducationSection />
+      <ServicesSection />
+      <SkillsSection />
+      <ExperienceSection />
+      <ProjectSection />
+      <Footer />
+    </main>
+    <BackTop />
   </div>
 </template>
 
 <script setup>
-import { ref } from 'vue';  
-import { defineAsyncComponent } from 'vue';
-
-const Navbar = defineAsyncComponent(() => import('@/components/NavBar.vue'));
-const IntroductionSection = defineAsyncComponent(() => import('@/components/IntroductionSection.vue'));
-const EducationSection = defineAsyncComponent(() => import('@/components/EducationSection.vue'));
-const SkillsSection = defineAsyncComponent(() => import('@/components/SkillsSection.vue'));
-const ExperienceSection = defineAsyncComponent(() => import('@/components/ExperienceSection.vue'));
-const ProjectSection = defineAsyncComponent(() => import('@/components/ProjectSection.vue'));
-const Footer = defineAsyncComponent(() => import('@/components/Footer.vue'));
-const BackTop = defineAsyncComponent(() => import('@/components/BackTop.vue'));
-
-
+import NavBar from './components/NavBar.vue';
+import professionalPhoto from './assets/1000031856.jpg';
+import IntroductionSection from './components/IntroductionSection.vue';
+import EducationSection from './components/EducationSection.vue';
+import ServicesSection from './components/ServicesSection.vue';
+import SkillsSection from './components/SkillsSection.vue';
+import ExperienceSection from './components/ExperienceSection.vue';
+import ProjectSection from './components/ProjectSection.vue';
+import Footer from './components/Footer.vue';
+import BackTop from './components/BackTop.vue';
 </script>
