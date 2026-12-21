@@ -28,6 +28,8 @@
           </div>
           <figure class="about-portrait">
             <div class="about-portrait-frame">
+              <span class="portrait-orbit portrait-orbit-one" aria-hidden="true"></span>
+              <span class="portrait-orbit portrait-orbit-two" aria-hidden="true"></span>
               <img :src="professionalPhoto" alt="Anette Babatio in professional attire" />
               <span class="portrait-pin" aria-hidden="true">AJ</span>
             </div>
@@ -52,7 +54,7 @@
 
 <script setup>
 import NavBar from './components/NavBar.vue';
-import professionalPhoto from './assets/1000031856.jpg';
+import professionalPhoto from './assets/1000031856-transparent.png';
 import IntroductionSection from './components/IntroductionSection.vue';
 import EducationSection from './components/EducationSection.vue';
 import ServicesSection from './components/ServicesSection.vue';
