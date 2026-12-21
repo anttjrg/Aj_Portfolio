@@ -1,5 +1,22 @@
-# Vue 3 + Vite
+# AJ Portfolio
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+This portfolio is built with Vue 3 and Vite and is configured for deployment on Vercel.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+## Run locally
+
+```sh
+npm install
+npm run dev
+```
+
+## Build
+
+```sh
+npm run build
+```
+
+Vite writes the production site to `dist`.
+
+## Deploy on Vercel
+
+Import this GitHub repository in Vercel and deploy it. The Vercel project settings are defined in `vercel.json`; Vercel builds the project and serves the `dist` output. Subsequent pushes to the connected branch deploy automatically.
